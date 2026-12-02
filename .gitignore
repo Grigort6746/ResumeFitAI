@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+frontend/dist/
+data/
+*.db
+*.sqlite*
+__pycache__/
+.pytest_cache/
+*.pyc
+.env*
+!.env.example
+*.log
+test-results/
+*.tsbuildinfo
+.test-deps/
+.offline-wheels/

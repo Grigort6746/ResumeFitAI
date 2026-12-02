@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Europe/Moscow",
+  "source_directory": "F:\\ResumeFitAI",
+  "method": "read-only source inspection; application and tests not executed",
+  "git_metadata_in_root": false,
+  "remote_repository": "https://github.com/Grigort6746/ResumeFitAI",
+  "template_docx": {
+    "filename": "МАИ_Шаблон_отчёта_по_курсовой_работе.docx",
+    "sha256": "d79240b90c8bba9dc8a0581023c47a4e984368cea5b7e49092a535e56518b822"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "307a7614a88b57e3a9e3e86be9f856ac0c3c330a325da8cd81287855ee6e8038"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "22efca5c127bef5593827660a7cefa030bd2b81bd46efd9f2bfc3f5c47167266"
+    },
+    {
+      "path": "start.ps1",
+      "sha256": "32452e241f3ec2ed485cad63d3ffbd40ce29c367d48f937c5cf8998b84f014e4"
+    },
+    {
+      "path": "install.ps1",
+      "sha256": "16d1fc1d5669b32f841986d9479019a5910193aa01be2a8053851b2fad2818c1"
+    },
+    {
+      "path": "backend/requirements.txt",
+      "sha256": "a3480310a79eecd3f7d5315e81b927a080d5ad8d2fbb5f3695fa66b4ae9c145b"
+    },
+    {
+      "path": "backend/main.py",
+      "sha256": "c52a07c878dc61a0d092f17e1c20a74c4f7aee730b511f162987b7ab390de7d4"
+    },
+    {
+      "path": "backend/models.py",
+      "sha256": "6ae16408c43acf90878483ff9510230261728b3d1c59823a3df4e9e2e00aa012"
+    },
+    {
+      "path": "backend/ai.py",
+      "sha256": "064c71555ae9a20cac5c689e648b6915057fc385af803b875ec6e653217839bf"
+    },
+    {
+      "path": "backend/db.py",
+      "sha256": "d40030115f279720eac8c2c7f1537aa42b40d37b816622f555a2b9c1dc43c180"
+    },
+    {
+      "path": "backend/exports.py",
+      "sha256": "7dbf9da2aa3418f196d2500e225bf6b9db3a7ef74ba358dafd73e4571c081b9a"
+    },
+    {
+      "path": "backend/network.py",
+      "sha256": "ead6829e9556341d3786dcc686dd68bd604a3681fd4f4141b3ead7338704d45b"
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "13627a51ad95fa627be8583108f312f4ac845448d3c1a1bce687cf152a0ded0a"
+    },
+    {
+      "path": "frontend/src/review.ts",
+      "sha256": "09287717cdbe03d9980c55cb6ab9813007135fdd09ad07d9a5b4724cc2408962"
+    },
+    {
+      "path": "frontend/src/ReviewDialog.tsx",
+      "sha256": "c4bec91885096c6f9eb371cfa11ccafa8e02edfd8f9833ad4f885b9cbf08dc01"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "bd8ea517435cabaa287923037dd5350b0bb833a77809be69eb36042ee7b962c7"
+    },
+    {
+      "path": "scripts/manage.py",
+      "sha256": "ed2f85b9fe266be0a1790cb3683c031295a7b5bf14f0f9483ab7f1ebd1f134e6"
+    },
+    {
+      "path": "backend/tests/test_core.py",
+      "sha256": "efd6e63dd65898e05496ed7c5a1854e5bc04b0ff43bc3037131c59ac34e91d4f"
+    }
+  ],
+  "inspection_note": "Baseline source inspection before publication; README may receive a documented additive coursework section.",
+  "author": "Ермаков Григорий Романович",
+  "group": "М80-101БВ-26"
+}
